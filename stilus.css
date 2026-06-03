@@ -1,3 +1,23 @@
 *{
     box-sizing: border-box;
 }
+h1{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+menu{
+    text-align: center;
+
+}
+article.elso{
+    background-image:url(dolgozat_9_SZF/forrasok/fooldal_forrasok/galeria/galeria_hatter.png);
+}
+article.masodik{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+img{
+    width: 600px;
+    max-width:80%;
+}
