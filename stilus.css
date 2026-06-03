@@ -12,18 +12,20 @@ menu{
 }
 a{
     text-decoration: none;
-    color: black;
+    color: black;   
 }
 article.elso{
     background-image:url(dolgozat_9_SZF/forrasok/fooldal_forrasok/galeria/galeria_hatter.png);
-    border: 15px;
+    padding : 15px;
     margin: -8px;
 }
 article.masodik{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     background-image: url(dolgozat_9_SZF/forrasok/fooldal_forrasok/galeria/galeria_hatter.png);
+        padding : 15px;
         margin: -8px;
+        background-size: cover;
 }
 img{
     width: 800px;
@@ -34,16 +36,24 @@ footer{
     background-color: cyan;
     text-align: center;
 }
+li{
+    color: darkblue;
+}
+p{
+    color: darkblue;
+    text-size-adjust: 13px;
+}
+h4{
+    color: darkblue;
+        text-size-adjust: 17px;
+
+}
+
 @media screen and (max-width: 400px){
 article.elso{
 grid-template-columns: 1fr;
-}    
-}
-@media screen and (max-width: 400px){
+}  
 article.masodik{
 grid-template-columns: 1fr;
 }    
-}
-main{
-    
 }
