@@ -6,7 +6,7 @@ h1{
     font-weight: bold;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-menu{
+nav{
     text-align: center;
 
 }
@@ -41,14 +41,7 @@ li{
 }
 p{
     color: darkblue;
-    text-size-adjust: 13px;
 }
-h4{
-    color: darkblue;
-        text-size-adjust: 17px;
-
-}
-
 @media screen and (max-width: 400px){
 article.elso{
 grid-template-columns: 1fr;
