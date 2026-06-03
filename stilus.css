@@ -10,13 +10,20 @@ menu{
     text-align: center;
 
 }
+a{
+    text-decoration: none;
+    color: black;
+}
 article.elso{
     background-image:url(dolgozat_9_SZF/forrasok/fooldal_forrasok/galeria/galeria_hatter.png);
+    border: 15px;
+    margin: -8px;
 }
 article.masodik{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     background-image: url(dolgozat_9_SZF/forrasok/fooldal_forrasok/galeria/galeria_hatter.png);
+        margin: -8px;
 }
 img{
     width: 800px;
@@ -36,4 +43,7 @@ grid-template-columns: 1fr;
 article.masodik{
 grid-template-columns: 1fr;
 }    
+}
+main{
+    
 }
